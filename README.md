@@ -115,4 +115,5 @@ cp /path/to/this/repo/commands/*.md .opencode/commands/
 - **Optional skill:** `/app-init` mentions a `cloudflare-workers` skill for platform limits and runtime gotchas, but the command runs fine without it.
 - **Safety:** `/handoff` commits locally but never pushes. `/app-sec` never edits application code, reads secret values, or commits its report.
 
+/app-sec
 - **Based On** this skill released by Cloudflare - https://github.com/cloudflare/security-audit-skill?cf_target_id=8DADAA1A4B463B6B2CE2BAE4F66045CB - and adopted but cut down so that it is suitable for home/low cost projects, where the cost can be kept to a minimum.
